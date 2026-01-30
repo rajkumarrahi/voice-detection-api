@@ -1,0 +1,39 @@
+from gtts import gTTS
+
+print("Generating AI voice...")
+
+text = "Hello, this is a test of AI generated voice for the hackathon project"
+tts = gTTS(text=text, lang='en')
+tts.save("test_audio.mp3")
+
+print("AI voice saved as test_audio.mp3")
+```
+
+3. **Ctrl + S**
+4. **Name:** `generate_ai_voice.py`
+
+---
+
+## 📝 FILE 4: Create .gitignore
+
+1. **File** → **New File**
+2. **Paste this:**
+```
+venv/
+__pycache__/
+*.pyc
+.env
+test_audio.mp3
+```
+
+3. **Ctrl + S**
+4. **Name:** `.gitignore` (with the dot!)
+
+---
+
+## 📝 FILE 5: Create runtime.txt
+
+1. **File** → **New File**
+2. **Paste this:**
+```
+python-3.11.0
